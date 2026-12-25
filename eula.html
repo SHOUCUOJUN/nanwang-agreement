@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>难忘用户协议</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0;
+    padding: 24px 18px 48px;
+    background: #f2f6f9;
+    color: #1f2733;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px 24px 36px;
+    box-shadow: 0 2px 12px rgba(31, 39, 51, 0.06);
+  }
+  h1 { font-size: 22px; margin: 0 0 6px; color: #121820; }
+  .meta { color: #6b7684; font-size: 13px; margin-bottom: 24px; }
+  h2 { font-size: 16px; margin: 26px 0 8px; color: #121820; }
+  p { margin: 0 0 10px; }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .note { background: #f7f9fc; border-left: 3px solid #4263eb; padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 14px 0; }
+  footer { margin-top: 30px; padding-top: 16px; border-top: 1px solid #e8edf3; color: #6b7684; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>难忘用户协议</h1>
+  <div class="meta">生效日期：2026年12月25日 · 应用版本：1.0.0</div>
+
+  <p>欢迎使用「难忘」（以下简称“本应用”）。本应用由个人开发者（与华为开发者中心实名登记信息一致，以下简称“开发者”）提供。请您在安装和使用前仔细阅读本协议；安装或使用本应用即视为您已阅读并同意本协议全部条款。若您不同意，请停止使用并卸载本应用。</p>
+
+  <h2>一、服务说明</h2>
+  <p>本应用是一款在华为 HarmonyOS 设备上运行的本地备忘与提醒工具，提供备忘记录、银行卡账单日/还款日/年费日绑定与提醒、分组管理、待办与已完成列表、日历查看以及系统定时提醒等功能。</p>
+  <div class="note">本应用为纯本地单机应用：不联网、无账号体系、不设付费项目、不集成第三方 SDK，不收集或上传任何个人信息。用户填写的备忘内容、银行卡信息与提醒设置仅保存在当前设备本地，卸载应用即全部清除。个人信息处理规则详见《难忘隐私政策》。</div>
+
+  <h2>二、设备权限</h2>
+  <p>为实现定时提醒功能，本应用申请以下系统权限，仅在相应功能范围内使用：</p>
+  <ul>
+    <li><code>ohos.permission.PUBLISH_AGENT_REMINDER</code>（系统代理提醒）：用于按用户设定的时间发布系统级定时提醒，使应用关闭后仍能到点通知。</li>
+    <li><code>ohos.permission.READ_CALENDAR</code> / <code>ohos.permission.WRITE_CALENDAR</code>（日历读写）：用于系统提醒降级时在日历中读写本应用相关的提醒日程，不读取与本应用无关的日历内容，也不上传任何日历数据。</li>
+  </ul>
+  <p>您可在系统设置中管理或关闭上述权限；关闭后，依赖该权限的提醒功能可能无法正常工作。</p>
+
+  <h2>三、用户须知</h2>
+  <ul>
+    <li>您应自行妥善保管设备与本地数据。本应用不提供云备份或账号同步，卸载应用、清除应用数据或更换设备前，请自行留存重要内容。</li>
+    <li>提醒的送达依赖系统通知权限、闹钟/静音设置、省电策略及设备状态。系统限制、设备关机、权限被关闭或通知被清理均可能导致提醒延迟或未送达，请合理安排重要事项并自行核对。</li>
+    <li>银行卡账单日、还款日、年费日等信息由您自行填写与维护。本应用仅作日期提醒，不连接银行或任何金融机构，不构成财务、还款或投资建议，请以发卡行官方账单与通知为准。</li>
+    <li>您承诺合法、合规使用本应用，不利用本应用存储或传播违法违规内容。</li>
+  </ul>
+
+  <h2>四、知识产权</h2>
+  <p>本应用及其界面设计、程序代码、图标、文案等内容的知识产权归开发者所有，受相关法律法规保护。未经开发者书面许可，不得复制、修改、反编译、分发或用于商业用途。</p>
+
+  <h2>五、免责声明</h2>
+  <p>本应用按“现状”提供。在法律允许的范围内，因设备故障、系统升级、权限设置、不可抗力或用户自身操作等原因导致的数据丢失、提醒未送达或由此产生的间接损失，开发者不承担责任。</p>
+
+  <h2>六、协议更新与联系</h2>
+  <p>开发者可根据功能调整或法律法规要求更新本协议，更新后的协议将在本页面公布并注明生效日期。您继续使用本应用即视为接受更新后的协议。</p>
+  <p>如对本协议有任何疑问、意见或投诉，可通过华为应用市场应用详情页的开发者联系方式，或《难忘隐私政策》中载明的联系邮箱与开发者取得联系。</p>
+
+  <footer>难忘 · 用户协议 · 2026-12-25</footer>
+</main>
+</body>
+</html>
